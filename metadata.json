@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis",
+  "description": "Standalone voice and text AI assistant that answers any question in Hindi, Hinglish, or English with no account or pairing required.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
